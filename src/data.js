@@ -37,7 +37,7 @@ export const education = [
 export const aboutPoints = [
   "Focused on Java Full Stack Development, from REST APIs and databases to React interfaces.",
   "Comfortable across frontend and backend development, including Spring Boot, Flask and FastAPI.",
-  "Interested in AI, LLM applications and cloud computing, with hands-on RAG.",
+  "Interested in AI, LLM applications and cloud computing, with hands-on RAG work.",
   "Strong problem-solving mindset and a habit of continuous learning.",
   "Built academic and practical software projects, from idea to working application.",
 ];
